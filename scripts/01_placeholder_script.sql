@@ -1,0 +1,9 @@
+-- The streams and tasks tutorial did not contain code blocks for a complete script extraction.
+-- Please refer to the main tutorial markdown file for concepts.
+--
+-- Example Task:
+-- CREATE TASK my_task
+--   WAREHOUSE = compute_wh
+--   SCHEDULE = 'USING CRON 0 9 * * * UTC'
+-- AS
+--   CALL my_stored_procedure();
