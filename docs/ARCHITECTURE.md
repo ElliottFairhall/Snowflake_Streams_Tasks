@@ -1,6 +1,6 @@
 # Snowflake Streams and Tasks - Architecture and design rationale
 
-*Last updated: 2026-11-07 · commit 2edefc322*
+*Last updated: 2026-12-02 · commit c2f7a6232*
 
 ## 1. Purpose and scope
 
@@ -18,15 +18,9 @@ record of the notebook's run results (no outputs are stored), so this document d
 
 ## 3. Architecture at a glance
 
-```mermaid
-graph LR
-    dml["INSERT, UPDATE, DELETE - (Snowflake SQL)"] -->|change| cust["customers - (table)"]
-    cust -->|is tracked by| stream["customers_stream - (stream, standard)"]
-    task["cdc_task, 1 MINUTE - (task + SYSTEM STREAM_HAS_DATA)"] -->|calls when data exists| proc["process_customer_changes - (SQL scripting procedure)"]
-    proc -->|reads| stream
-    proc -->|closes and inserts rows in| hist["customers_history - (SCD Type 2 table)"]
-    wh["streams_tasks_wh XSMALL - (virtual warehouse)"] -->|provides compute to| task
-```
+![Architecture at a glance diagram](diagrams/architecture-at-a-glance.png)
+
+Diagram source: [architecture-at-a-glance.drawio](diagrams/architecture-at-a-glance.drawio)
 
 The stream records changes since its offset. The task wakes every minute, checks the stream cheaply, and only then runs
 the procedure, which applies the changes to the history table.
