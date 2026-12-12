@@ -1,6 +1,6 @@
 # Snowflake Streams and Tasks - Architecture and design rationale
 
-*Last updated: 2026-12-02 · commit c2f7a6232*
+*Last updated: 2026-12-12 · commit c2f7a6232*
 
 ## 1. Purpose and scope
 
@@ -108,8 +108,6 @@ empty or duplicated `customers_history`, or `TASK_HISTORY` rows in a failed or s
 - The 00 script and the notebook use different objects; the 00 script's table is never given a stream.
 - The tutorial markdown says tasks are enabled, disabled, resumed and suspended "using the `TASK_HISTORY` table
   function"; that function reports history, and `ALTER TASK ... RESUME` / `SUSPEND` do the state changes.
-- The tutorial links to an external repository under an older name (`Snowflake_Tasks_Streams`) rather than the local
-  notebook.
 - `CREATE OR REPLACE STREAM` / `TASK` are used in the notebook; replacing a stream resets its offset and drops
   unconsumed changes. Acceptable in a disposable database, not elsewhere.
 - Task privileges and the role used by the notebook are not stated. `TODO: verify`

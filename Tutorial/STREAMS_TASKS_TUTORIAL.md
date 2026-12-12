@@ -80,7 +80,7 @@ In this tutorial, we’ll be exploring how to construct a database, schema, and 
 into creating a stream and a task, and implementing the concept of Slowly Changing Dimensions (SCD) Type 2 using a
 stored procedure.
 
-[Link to Tutorial](https://github.com/ElliottFairhall/Snowflake_Tasks_Streams/blob/main/tutorial/STREAM%26TASKTUTORIAL.md)
+[Open the tutorial notebook](../notebook/Streams_Tasks_Tutorial.ipynb)
 
 By the end of this tutorial, you’ll have gained a comprehensive understanding of how to leverage some of Snowflake’s
 robust features to efficiently capture and process data changes in a scalable manner.
