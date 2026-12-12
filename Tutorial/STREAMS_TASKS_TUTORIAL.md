@@ -94,7 +94,7 @@ can create data pipelines that perform continuous ELT workflows, data quality ch
 
 ## 📖 Additional Resources
 
-- [Quick Start - Streams & Tasks](https://quickstarts.snowflake.com/guide/getting_started_with_streams_and_tasks/#0)
+- [Snowflake docs - Streams and Tasks](https://docs.snowflake.com/en/user-guide/data-pipelines-intro)
 - [Data Engineering Simplified Video - Streams & Tasks](https://www.bing.com/videos/riverview/relatedvideo?&q=streams+and+tasks&&mid=28ED2FD13FC49005DFE328ED2FD13FC49005DFE3&&FORM=VRDGAR)
 - [Snowflake Dynamic Tables VS Streams & Tasks VS Materialized Views | by Divyansh Saxena | Snowflake | Medium](https://medium.com/snowflake/snowflake-dynamic-tables-vs-streams-tasks-vs-materialized-views-c8e8a6a93b67)
 
